@@ -12,4 +12,4 @@ I am NOT interested in:
 
 ### Links
 
-🌲 [Portfolio](https://foresthoffman.com) | 📝 [Blog](https://dev.to/foresthoffman) | 👨‍💻 [LinkedIn](https://www.linkedin.com/in/foresthoffman/)
+🌲 [Portfolio](https://foresthoffman.com) | 📝 [Blog](https://dev.to/foresthoffman) | 👨‍💻 [LinkedIn](https://www.linkedin.com/in/foresthoffman/) | 🔗️ [GitLab](https://gitlab.com/foresthoffman) | 🔗️ [GitHub](https://github.com/foresthoffman)
